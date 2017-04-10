@@ -12,11 +12,11 @@ jsp 페이지에서 클라이언트와 서버(서비스)의 일반적인 요청/
 
 
 # summary 02.KywpcmDotXyz
-bootstrap을 활용한 웹 사이트 개인 프로젝트
+라즈베리파이 개인 홈페이지 프로젝트
 
 = Introduction =
 
-bootstrap을 활용한 웹 사이트 개인 프로젝트
+라즈베리파이 개인 홈페이지 프로젝트
 
 = Details =
 
@@ -34,5 +34,3 @@ OJT 과제 프로젝트
 
 = Details =
 
-
-# summary 04.
